@@ -25,7 +25,7 @@ commands:
 python manage.py syncdb
 python manage.py populatedb
 python manage.py runserver
-```
+``
 
 ## Usage
 
